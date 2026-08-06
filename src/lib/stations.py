@@ -1,4 +1,4 @@
-from stats import Stats
+from .stats import Stats
 import uuid
 class Station:
     def __init__(self, name, operator, sensor):
